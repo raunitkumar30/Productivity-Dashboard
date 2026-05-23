@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="Images\apple-touch-icon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="main">
+        <section class="allElems">
+            <nav class="navbar">
+                <div class="nav-left">
+                    <h1>Productivity Dashboard</h1>
+                </div>
+
+                <div class="nav-right">
+                    <button id="themeSwitcherBtn">
+                        <i class="fa-solid fa-palette"></i> Change Theme
+                    </button>
+                </div>
+            </nav>
+            <header>
+                <div class="header1">
+                    <h2>21 April,2026</h2>
+                    <h1>Saturday, 1.00 PM</h1>
+                    <h4>Bhopal [MP]</h4>
+                </div>
+                <div class="header2">
+                    <h2>20 °C</h2>
+                    <h3>Light Rain</h3>
+                    <h4 class="heat-index">Heat Index: 22 °C</h4>
+                    <h4 class="humidity">Humidity: 60%</h4>
+                    <h4 class="wind-speed">Wind Speed: 10 km/h</h4>
+                </div>
+            </header>
+            <div class="allFeatures">
+                <div class="todo elem" id="0">
+                    <img src="Images\to_do.jpg" alt="">
+                    <h2>To Do List</h2>
+                </div>
+                <div class="daily elem" id="1">
+                    <img src="Images\img5.jpg" alt="">
+                    <h2>Daily Planner</h2>
+                </div>
+                <div class="moti elem" id="2">
+                    <img src="Images/pexels-thirdman-5981822.jpg" alt="">
+                    <h2>Motivation</h2>
+                </div>
+                <div class="pomo elem" id="3">
+                    <img src="Images\pexels-photo-4954710.webp" alt="">
+                    <h2>Pomodoro Timer</h2>
+                </div>
+                <div class="goals elem" id="4">
+                    <img src="Images\pexels-cottonbro-3831849.jpg" alt="">
+                    <h2>Daily Goals</h2>
+                </div>
+            </div>
+        </section>
+
+        <section class="fullElem todo-page fullpage">
+            <button class="back" id="0"><i class="fa-solid fa-xmark"></i></button>
+            <h2>Your Personalised Task List</h2>
+            <div class="todo-container">
+                <div class="addTask">
+                    <form>
+                        <input class="inputtask" type="text" placeholder="Enter Task" required>
+                        <textarea name="" class="inputtask" placeholder="Enter Details"></textarea>
+                        <div class="markasimp">
+                            <input type="checkbox" name="checkbox" id="check">
+                            <label for="check">Mark as Important</label>
+                        </div>
+                        <button>Add Task</button>
+                    </form>
+                </div>
+                <div class="showTask">
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="fullElem daily-planner fullpage">
+            <button class="back" id="1"><i class="fa-solid fa-xmark"></i></button>
+            <h2>Plan Your Day To Be More Productive</h2>
+
+            <div class="day-planner">
+                <div class="day-planner-time">
+                    <p>6.00</p>
+                    <input type="text" placeholder="...">
+                </div>
+                <div class="day-planner-time">
+                    <p>6.00</p>
+                    <input type="text" placeholder="...">
+                </div>
+                <div class="day-planner-time">
+                    <p>6.00</p>
+                    <input type="text" placeholder="...">
+                </div>
+                <div class="day-planner-time">
+                    <p>6.00</p>
+                    <input type="text" placeholder="...">
+                </div>
+            </div>
+        </section>
+
+
+        <section class="fullElem motivation fullpage">
+            <button class="back" id="2"><i class="fa-solid fa-xmark"></i></button>
+            <h2>Today's Motivation Quote</h2>
+
+            <div class="quotebox">
+                <div class="quote"></div>
+                <div class="author"></div>
+
+                <div class="quoteicons">
+                    <button><i class="fa-solid fa-share-nodes"></i></button>
+                    <button><i class="fa-regular fa-clipboard"></i></button>
+                    <button><i class="fa-solid fa-heart"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="fullElem pomodoro-timer fullpage">
+            <button class="back" id="3"><i class="fa-solid fa-xmark"></i></button>
+            <h2>Pomodoro Timer</h2>
+
+            <div class="pomodoro-container">
+                <div class="pomodoro-durations">
+                    <button class="mode active" data-time="25">pomodoro</button>
+                    <button class="mode" data-time="5">short break</button>
+                    <button class="mode" data-time="10">long break</button>
+                </div>
+
+                <div class="pomodoro-clock">25:00</div>
+
+                <div class="pomodoro-clock-actions">
+                    <button class="start">start</button>
+                    <button class="icon-btn restart">
+                        <i class="fa-solid fa-rotate-right"></i>
+                    </button>
+                </div>
+                <audio id="alarmSound" src="./Audio/soundreality-alarm-471496.mp3" loop></audio>
+                <div class="timeup-message">
+                    ⏰ Time's Up!
+                    <button class="stop-alarm">Stop Sound</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="fullElem daily-goals fullpage">
+            <button class="back" id="4"><i class="fa-solid fa-xmark"></i></button>
+            <h2>Daily Goals</h2>
+
+            <div class="goals-progress-container">
+                <div class="progress-info">
+                    <span class="progress-text">Progress: 0%</span>
+                    <span class="progress-count">0 of 0 completed</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 0%;"></div>
+                </div>
+            </div>
+
+            <div class="goals-container">
+                <div class="addGoal">
+                    <form id="addGoalForm">
+                        <input class="inputgoal" type="text" placeholder="What is your primary goal today?" required>
+                        <button type="submit">Add Goal</button>
+                        <button type="button" class="reset-goals-btn">Reset All</button>
+                    </form>
+                </div>
+                <div class="showGoals">
+                    // Goals will be displayed here
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
